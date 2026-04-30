@@ -1,0 +1,188 @@
+{
+  "topic": "3.1 Effect of corpus size and domain on word embeddings (Word2Vec)",
+  "intrinsic": [
+    {
+      "model": "text8_1000k",
+      "wordsim_pearson": 0.3497731036830603,
+      "wordsim_pearson_std": 0.005259292678963008,
+      "wordsim_n_pairs": 266.0,
+      "wordsim_coverage": 0.753541076487252,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.2464589235127479,
+      "analogy_subset_acc": 0.0023333333333333335,
+      "analogy_subset_acc_std": 0.0005773502691896258
+    },
+    {
+      "model": "text8_50k",
+      "wordsim_pearson": 0.29818996142852217,
+      "wordsim_pearson_std": 0.04980421280034186,
+      "wordsim_n_pairs": 32.0,
+      "wordsim_coverage": 0.0906515580736544,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.9093484419263455,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    },
+    {
+      "model": "text8_gen_200k",
+      "wordsim_pearson": 0.16013865899909863,
+      "wordsim_pearson_std": 0.008675190030861103,
+      "wordsim_n_pairs": 148.0,
+      "wordsim_coverage": 0.4192634560906516,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.5807365439093484,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    },
+    {
+      "model": "text8_200k",
+      "wordsim_pearson": 0.1572144081378867,
+      "wordsim_pearson_std": 0.010072457873590278,
+      "wordsim_n_pairs": 148.0,
+      "wordsim_coverage": 0.4192634560906516,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.5807365439093484,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    },
+    {
+      "model": "reuters_200k",
+      "wordsim_pearson": -0.014597780456570947,
+      "wordsim_pearson_std": 0.01981699629900819,
+      "wordsim_n_pairs": 88.0,
+      "wordsim_coverage": 0.24929178470254956,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.7507082152974505,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    },
+    {
+      "model": "emotion_social",
+      "wordsim_pearson": -0.029336681173116514,
+      "wordsim_pearson_std": 0.07489897238645704,
+      "wordsim_n_pairs": 77.0,
+      "wordsim_coverage": 0.21813031161473087,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.7818696883852692,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    },
+    {
+      "model": "sci_med_200k",
+      "wordsim_pearson": -0.03013934752546017,
+      "wordsim_pearson_std": 0.006111555390910318,
+      "wordsim_n_pairs": 106.0,
+      "wordsim_coverage": 0.3002832861189802,
+      "wordsim_coverage_std": 0.0,
+      "wordsim_oov_rate": 0.69971671388102,
+      "analogy_subset_acc": 0.0,
+      "analogy_subset_acc_std": 0.0
+    }
+  ],
+  "extrinsic": [
+    {
+      "embedding": "text8_1000k",
+      "accuracy": 0.6631762652705061,
+      "accuracy_std": 0.01187666456266681,
+      "f1": 0.6602111869646312,
+      "f1_std": 0.013072044575415031,
+      "doc_coverage": 0.8627914985020956,
+      "doc_coverage_std": 0.004339657865918103,
+      "doc_oov_rate": 0.13720850149790445,
+      "n_docs_used": 3816.0
+    },
+    {
+      "embedding": "reuters_200k",
+      "accuracy": 0.3915135608048994,
+      "accuracy_std": 0.02334089513902729,
+      "f1": 0.38947577811053447,
+      "f1_std": 0.024361433656891397,
+      "doc_coverage": 0.6930758953094482,
+      "doc_coverage_std": 0.0031838881625949112,
+      "doc_oov_rate": 0.30692410469055176,
+      "n_docs_used": 3809.0
+    },
+    {
+      "embedding": "emotion_social",
+      "accuracy": 0.37270341207349084,
+      "accuracy_std": 0.02500335811451138,
+      "f1": 0.3492516432163327,
+      "f1_std": 0.027721372183925678,
+      "doc_coverage": 0.7199742396672567,
+      "doc_coverage_std": 0.005100948409075234,
+      "doc_oov_rate": 0.28002576033274335,
+      "n_docs_used": 3809.0
+    },
+    {
+      "embedding": "text8_200k",
+      "accuracy": 0.36132983377077865,
+      "accuracy_std": 0.010193508484454127,
+      "f1": 0.3247059049197812,
+      "f1_std": 0.0074004071818427825,
+      "doc_coverage": 0.7625822822252909,
+      "doc_coverage_std": 0.0023541175009496205,
+      "doc_oov_rate": 0.23741771777470908,
+      "n_docs_used": 3809.0
+    },
+    {
+      "embedding": "text8_gen_200k",
+      "accuracy": 0.35914260717410323,
+      "accuracy_std": 0.010688356712922663,
+      "f1": 0.32539463241128325,
+      "f1_std": 0.005345247921717188,
+      "doc_coverage": 0.7625822822252909,
+      "doc_coverage_std": 0.0023541175009496205,
+      "doc_oov_rate": 0.23741771777470908,
+      "n_docs_used": 3809.0
+    },
+    {
+      "embedding": "sci_med_200k",
+      "accuracy": 0.35255570117955437,
+      "accuracy_std": 0.01589037438136585,
+      "f1": 0.34535627757425935,
+      "f1_std": 0.01774692357050449,
+      "doc_coverage": 0.8157195647557577,
+      "doc_coverage_std": 0.002344189589394939,
+      "doc_oov_rate": 0.18428043524424234,
+      "n_docs_used": 3813.0
+    },
+    {
+      "embedding": "text8_50k",
+      "accuracy": 0.3105562855891371,
+      "accuracy_std": 0.023846969056182606,
+      "f1": 0.22879631912974027,
+      "f1_std": 0.03737546897452987,
+      "doc_coverage": 0.6217462023099264,
+      "doc_coverage_std": 0.003913702286888931,
+      "doc_oov_rate": 0.37825379769007367,
+      "n_docs_used": 3804.0
+    }
+  ],
+  "corpus_word_counts": {
+    "text8_50k": 50000,
+    "text8_200k": 200000,
+    "text8_1000k": 1000000,
+    "text8_gen_200k": 200000,
+    "reuters_200k": 200000,
+    "sci_med_200k": 196063,
+    "emotion_social": 200000
+  },
+  "w2v": {
+    "vector_size": 100,
+    "window": 5,
+    "min_count": 5,
+    "workers": 4,
+    "sg": 1,
+    "negative": 5,
+    "epochs": 5,
+    "sample": 0.0001,
+    "seed": 42
+  },
+  "seed": 42
+  ,
+  "seeds": [
+    13,
+    42,
+    77
+  ]
+}
